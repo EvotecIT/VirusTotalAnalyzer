@@ -8,7 +8,7 @@
     Description          = 'VirusTotal API v3 module for reports, submissions, community data, and publisher Monitor workflows.'
     FunctionsToExport    = @()
     GUID                 = '2e82faa1-d870-42b2-b5aa-4a63bf02f43e'
-    ModuleVersion        = '1.0.0'
+    ModuleVersion        = '1.0.1'
     PowerShellVersion    = '5.1'
     PrivateData          = @{
         PSData = @{
